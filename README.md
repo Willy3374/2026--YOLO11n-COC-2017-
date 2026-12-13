@@ -7,6 +7,77 @@
 - [完整验证集复测汇总](records/fullval_retest_summary.json)
 - [10 分钟汇报](YOLO11n_10min.pptx)和[逐页讲稿](presentation_notes.md)
 
+## 目录结构
+
+```
+.
+├── README.md                         # 本文件：环境依赖、数据准备、训练/评估命令、来源与修改
+├── report.md                         # 结果分析报告（基线选型、差距归因、消融、负结果、局限与下一步）
+├── presentation_notes.md             # 10 分钟汇报逐页讲稿
+├── YOLO11n_10min.pptx                # 10 分钟汇报幻灯片
+├── requirements-pypi.txt             # Python 依赖锁定清单
+│
+├── reproduce_yolo11n.py              # 主脚本：数据校验/标签转换、训练与续训、预测导出、COCOeval 汇总
+├── download_coco_train.py            # 下载 train2017 官方归档
+├── run_yolo11n_full.ps1              # 完整训练入口（参数控制 close_mosaic / scale / seed）
+├── run_yolo11n_val.ps1               # 单权重验证入口
+├── verify_checkpoints.ps1            # 六组检查点复测入口（先校验 SHA-256，再跑 COCOeval）
+│
+├── figures/                          # 报告配图
+│   ├── training_curves.png           # 逐轮验证 AP 与训练框回归损失曲线
+│   └── small_object_examples.png      # 四组小目标预测对照样例
+├── licenses/                          # 许可证与样例图片来源
+│   ├── Ultralytics-AGPL-3.0.txt
+│   └── figure_sources.md
+├── provenance/
+│   └── experiment_source.bundle      # 实验源代码与原始清单的 Git bundle（来源提交 579d9c5）
+│
+├── records/                          # 实验记录与复测汇总
+│   ├── experiment_records.csv         # 六组实验记录表（配置/种子/GPU/AP/AP50/AP75/时长/Commit）
+│   ├── ablation_summary.json          # 消融配对差值与多种子均值、样本标准差计算明细
+│   ├── fullval_retest_summary.json    # 完整 val2017 六组复测汇总
+│   ├── e2_pause.json                  # E2 中断与续训记录
+│   ├── package_validation.json       # 解包后独立复测 E2-s42 的记录
+│   ├── manifests/
+│   │   ├── train2017.txt              # train2017 118,287 张图像 ID 清单
+│   │   └── val2017.txt                # val2017 5,000 张图像 ID 清单
+│   └── package_validation_logs/       # 打包复测日志、指标与权重校验值
+│
+├── runs/                             # 训练与验证运行产物
+│   ├── yolo11n_e{0..3}_seed{42,43}/      # 各组训练输出（命名：组别_种子）
+│   │   ├── args.yaml                     # Ultralytics 训练参数回显
+│   │   ├── experiment.json                # 实验元信息（种子、因素、清单哈希、来源 Commit）
+│   │   ├── results.csv                   # 逐轮指标
+│   │   ├── training-command.txt           # 实际训练命令
+│   │   ├── weights/last.pt                # 最后一轮检查点
+│   │   └── train_*.stdout.log             # 训练标准输出日志（含续训分段）
+│   ├── yolo11n_e{0..3}_seed{42,43}_val/  # 各组验证输出
+│   │   ├── metrics.json                  # COCOeval 六项指标（AP/AP50/AP75/AP_S/AP_M/AP_L）
+│   │   ├── cocoeval.log / validation.log # 评估与验证日志
+│   │   ├── gpu-check.txt                 # GPU 环境记录
+│   │   ├── pip-freeze.txt                # 验证环境依赖快照
+│   │   └── weights-sha256.txt            # 检查点 SHA-256 校验值
+│   ├── fullval_20261129_*/               # 六组完整 val2017 复测结果
+│   └── yolo11n_official_val/             # 官方发布权重的本地复测记录
+│
+└── weights/
+    └── yolo11n.pt                    # 官方 YOLO11n 参考权重
+```
+
+### 文件与目录说明
+
+| 路径 | 说明 |
+|---|---|
+| `reproduce_yolo11n.py` | 命令行主脚本，`prepare` 负责 COCO 数据校验、图像 ID 核对与 YOLO 标签/验证 YAML 生成；训练、续训、预测导出与 COCOeval 汇总由各入口脚本调用。 |
+| `run_yolo11n_full.ps1` | 从随机初始化完整训练，按 `RunName / CloseMosaic / Scale / Seed` 传参，训练后自动评估最后一轮权重，中断后同名同参可续训。 |
+| `verify_checkpoints.ps1` | 复测附带检查点：校验权重 SHA-256，FP32、640 输入导出预测，用 COCOeval 计算指标并与原记录比对。 |
+| `run_yolo11n_val.ps1` | 对单个权重（如官方参考权重）跑验证并汇总指标。 |
+| `records/experiment_records.csv` | 核心实验记录表，每行一组实验，含模型/配置路径、改动说明、种子、GPU、训练图像数、训练时长、AP/AP50/AP75/AP_S/AP_M/AP_L、权重哈希、来源 Commit 与产物目录。 |
+| `records/ablation_summary.json` | 各组配对差值（如 E2−E0）与两种子均值、样本标准差的计算明细，对应报告中的消融表。 |
+| `runs/<case>_seed<seed>/` | 一组训练的全部产物：参数、元信息、逐轮结果、训练命令、检查点与 stdout 日志。 |
+| `runs/<case>_seed<seed>_val/` | 对应验证的产物：COCOeval 指标、日志、GPU 与依赖环境快照、权重校验值。 |
+| `provenance/experiment_source.bundle` | 来源提交 `579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6` 的 Git bundle，可用 `git clone .\provenance\experiment_source.bundle .\source_snapshot` 还原当时源码。 |
+
 ## 代码来源与修改
 
 基线由 Ultralytics 8.4.0 提供，使用官方的 YOLO11n 检测模型 YAML 和训练、验证入口。改动通过训练参数传入。E1 修改 `close_mosaic`，E2 修改 `scale`，E3 同时采用两项设置。实验脚本实现 COCO 数据校验、标签转换、训练和续训、预测导出及 COCOeval 汇总。Ultralytics 按 AGPL-3.0 发布，pycocotools 2.0.11 的上游分发采用 FreeBSD 许可证。[Ultralytics 源码](https://github.com/ultralytics/ultralytics/tree/v8.4.0) · [Ultralytics 许可原文](licenses/Ultralytics-AGPL-3.0.txt) · [pycocotools 许可原文](https://github.com/ppwwyyxx/cocoapi/blob/master/license.txt) · [样例来源](licenses/figure_sources.md)
