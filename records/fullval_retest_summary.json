@@ -1,0 +1,154 @@
+{
+  "split": "COCO 2017 val",
+  "image_count": 5000,
+  "completed": 6,
+  "total": 6,
+  "started_at": "2026-11-29T12:21:59.9958258+08:00",
+  "updated_at": "2026-11-29T12:31:55.0867055+08:00",
+  "runs": [
+    {
+      "case": "E0",
+      "seed": 42,
+      "image_count": 5000,
+      "checkpoint": "runs/yolo11n_e0_seed42/weights/last.pt",
+      "checkpoint_sha256": "4ad4adf4993bcaff380ad129e2e3f15a1f340ca1b27d235b1c87d9a68100b7a3",
+      "metrics_percent": {
+        "AP": 23.598102,
+        "AP50": 34.895032,
+        "AP75": 25.418722,
+        "AP_S": 10.800383,
+        "AP_M": 25.804652,
+        "AP_L": 33.594267
+      },
+      "difference_from_previous_pp": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_S": 0.0,
+        "AP_M": 0.0,
+        "AP_L": 0.0
+      },
+      "metrics_file": "runs/fullval_20261129_122159_e0_s42/metrics.json"
+    },
+    {
+      "case": "E1",
+      "seed": 42,
+      "image_count": 5000,
+      "checkpoint": "runs/yolo11n_e1_seed42/weights/last.pt",
+      "checkpoint_sha256": "1219c49f3c4bf60830422a3a40867610463c5dfe2fd83f1a14d669320d21450b",
+      "metrics_percent": {
+        "AP": 23.085452,
+        "AP50": 34.201846,
+        "AP75": 24.994723,
+        "AP_S": 10.993796,
+        "AP_M": 25.442785,
+        "AP_L": 32.652374
+      },
+      "difference_from_previous_pp": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_S": 0.0,
+        "AP_M": 0.0,
+        "AP_L": 0.0
+      },
+      "metrics_file": "runs/fullval_20261129_122159_e1_s42/metrics.json"
+    },
+    {
+      "case": "E2",
+      "seed": 42,
+      "image_count": 5000,
+      "checkpoint": "runs/yolo11n_e2_seed42/weights/last.pt",
+      "checkpoint_sha256": "df7524051d3f6bc8fa6b578b7f2f4b14effa374f1615d9cd4dea82f7f5afc63d",
+      "metrics_percent": {
+        "AP": 24.978257,
+        "AP50": 36.304763,
+        "AP75": 27.090996,
+        "AP_S": 11.979732,
+        "AP_M": 28.229254,
+        "AP_L": 36.723042
+      },
+      "difference_from_previous_pp": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_S": 0.0,
+        "AP_M": 0.0,
+        "AP_L": 0.0
+      },
+      "metrics_file": "runs/fullval_20261129_122159_e2_s42/metrics.json"
+    },
+    {
+      "case": "E3",
+      "seed": 42,
+      "image_count": 5000,
+      "checkpoint": "runs/yolo11n_e3_seed42/weights/last.pt",
+      "checkpoint_sha256": "97a65d6d5e1dc220fecb6ebceeb0e23f41e8c85d265aacf3fb3ac10afbcf32db",
+      "metrics_percent": {
+        "AP": 24.849315,
+        "AP50": 36.165834,
+        "AP75": 27.01664,
+        "AP_S": 11.80194,
+        "AP_M": 28.103818,
+        "AP_L": 36.124155
+      },
+      "difference_from_previous_pp": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_S": 0.0,
+        "AP_M": 0.0,
+        "AP_L": 0.0
+      },
+      "metrics_file": "runs/fullval_20261129_122159_e3_s42/metrics.json"
+    },
+    {
+      "case": "E0",
+      "seed": 43,
+      "image_count": 5000,
+      "checkpoint": "runs/yolo11n_e0_seed43/weights/last.pt",
+      "checkpoint_sha256": "e1d9fdb1a9322b36fe75af3d18ba8c57594abb4f8307fe307b4f3be22c1ea17b",
+      "metrics_percent": {
+        "AP": 24.912935,
+        "AP50": 36.329678,
+        "AP75": 27.003355,
+        "AP_S": 11.242017,
+        "AP_M": 27.749799,
+        "AP_L": 36.116604
+      },
+      "difference_from_previous_pp": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_S": 0.0,
+        "AP_M": 0.0,
+        "AP_L": 0.0
+      },
+      "metrics_file": "runs/fullval_20261129_122159_e0_s43/metrics.json"
+    },
+    {
+      "case": "E3",
+      "seed": 43,
+      "image_count": 5000,
+      "checkpoint": "runs/yolo11n_e3_seed43/weights/last.pt",
+      "checkpoint_sha256": "197510f66246e0fa76b0a3b1dbd6d62383400ceecb4343fe1b68bb6b8f064ab1",
+      "metrics_percent": {
+        "AP": 21.97766,
+        "AP50": 32.416949,
+        "AP75": 24.001096,
+        "AP_S": 10.303213,
+        "AP_M": 24.954435,
+        "AP_L": 32.104157
+      },
+      "difference_from_previous_pp": {
+        "AP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "AP_S": 0.0,
+        "AP_M": 0.0,
+        "AP_L": 0.0
+      },
+      "metrics_file": "runs/fullval_20261129_122159_e3_s43/metrics.json"
+    }
+  ]
+}

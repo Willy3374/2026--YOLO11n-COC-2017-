@@ -1,0 +1,23 @@
+{
+  "status": "paused",
+  "timestamp": "2026-11-26T20:43:06.013934+08:00",
+  "finished": [
+    {
+      "case": "E0",
+      "seed": 42,
+      "AP": 23.598102,
+      "AP_S": 10.800383
+    },
+    {
+      "case": "E1",
+      "seed": 42,
+      "AP": 23.085452,
+      "AP_S": 10.993796
+    }
+  ],
+  "active_case": "E2 seed 42",
+  "checkpoint": "D:\\COCO\\runs\\yolo11n_e2_seed42\\weights\\last.pt",
+  "completed_epochs": 2,
+  "next_epoch": 3,
+  "total_epochs": 30
+}

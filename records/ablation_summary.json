@@ -1,0 +1,439 @@
+{
+  "effects_pp": {
+    "E1-E0": {
+      "AP": -0.51265,
+      "AP50": -0.693186,
+      "AP75": -0.423999,
+      "AP_S": 0.193413,
+      "AP_M": -0.361867,
+      "AP_L": -0.941893
+    },
+    "E2-E0": {
+      "AP": 1.380155,
+      "AP50": 1.409731,
+      "AP75": 1.672274,
+      "AP_S": 1.179349,
+      "AP_M": 2.424602,
+      "AP_L": 3.128775
+    },
+    "E3-E0": {
+      "AP": 1.251213,
+      "AP50": 1.270802,
+      "AP75": 1.597918,
+      "AP_S": 1.001557,
+      "AP_M": 2.299166,
+      "AP_L": 2.529888
+    },
+    "E3-E2": {
+      "AP": -0.128942,
+      "AP50": -0.138929,
+      "AP75": -0.074356,
+      "AP_S": -0.177792,
+      "AP_M": -0.125436,
+      "AP_L": -0.598887
+    },
+    "E3-E1": {
+      "AP": 1.763863,
+      "AP50": 1.963988,
+      "AP75": 2.021917,
+      "AP_S": 0.808144,
+      "AP_M": 2.661033,
+      "AP_L": 3.471781
+    }
+  },
+  "interaction_pp": {
+    "AP": 0.383708,
+    "AP50": 0.554257,
+    "AP75": 0.349643,
+    "AP_S": -0.371205,
+    "AP_M": 0.236431,
+    "AP_L": 0.343006
+  },
+  "paired_seeds": {
+    "AP": {
+      "E0_mean": 24.2555185,
+      "E0_sd": 0.9297273304278519,
+      "E3_mean": 23.413487500000002,
+      "E3_sd": 2.0305667237282554,
+      "seed42_delta": 1.251213,
+      "seed43_delta": -2.9352750000000007,
+      "delta_mean": -0.8420310000000004,
+      "delta_sd": 2.9602940541561074
+    },
+    "AP50": {
+      "E0_mean": 35.612355,
+      "E0_sd": 1.0144479152021562,
+      "E3_mean": 34.2913915,
+      "E3_sd": 2.650862005388526,
+      "seed42_delta": 1.2708019999999962,
+      "seed43_delta": -3.912728999999999,
+      "delta_mean": -1.3209635000000013,
+      "delta_sd": 3.6653099205906825
+    },
+    "AP75": {
+      "E0_mean": 26.2110385,
+      "E0_sd": 1.1205047399919825,
+      "E3_mean": 25.508868,
+      "E3_sd": 2.132311611366405,
+      "seed42_delta": 1.597918,
+      "seed43_delta": -3.0022589999999987,
+      "delta_mean": -0.7021704999999994,
+      "delta_sd": 3.252816351358388
+    },
+    "AP_S": {
+      "E0_mean": 11.0212,
+      "E0_sd": 0.3122823962025401,
+      "E3_mean": 11.0525765,
+      "E3_sd": 1.0597600248473713,
+      "seed42_delta": 1.001557,
+      "seed43_delta": -0.9388040000000011,
+      "delta_mean": 0.031376499999999474,
+      "delta_sd": 1.3720424210499114
+    },
+    "AP_M": {
+      "E0_mean": 26.7772255,
+      "E0_sd": 1.3754266341046684,
+      "E3_mean": 26.5291265,
+      "E3_sd": 2.2269500758536327,
+      "seed42_delta": 2.2991659999999996,
+      "seed43_delta": -2.7953639999999993,
+      "delta_mean": -0.24809899999999985,
+      "delta_sd": 3.602376709958301
+    },
+    "AP_L": {
+      "E0_mean": 34.8554355,
+      "E0_sd": 1.783561597137733,
+      "E3_mean": 34.114156,
+      "E3_sd": 2.8425678461563595,
+      "seed42_delta": 2.5298879999999997,
+      "seed43_delta": -4.012447000000002,
+      "delta_mean": -0.741279500000001,
+      "delta_sd": 4.626129443294093
+    }
+  },
+  "runs": [
+    {
+      "id": "E0",
+      "seed": 42,
+      "close_mosaic": 10,
+      "scale": 0.5,
+      "train_count": 118287,
+      "val_count": 5000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+      "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+      "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+      "started_at": "2026-11-26T11:38:54.7495113+08:00",
+      "epochs": 30,
+      "training_seconds": 14341.8,
+      "resumed_after_epochs": "",
+      "AP": 23.598102,
+      "AP50": 34.895032,
+      "AP75": 25.418722,
+      "AP_S": 10.800383,
+      "AP_M": 25.804652,
+      "AP_L": 33.594267,
+      "checkpoint_sha256": "4ad4adf4993bcaff380ad129e2e3f15a1f340ca1b27d235b1c87d9a68100b7a3",
+      "training_dir": "runs/yolo11n_e0_seed42",
+      "evaluation_dir": "runs/yolo11n_e0_seed42_val"
+    },
+    {
+      "id": "E1",
+      "seed": 42,
+      "close_mosaic": 5,
+      "scale": 0.5,
+      "train_count": 118287,
+      "val_count": 5000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+      "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+      "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+      "started_at": "2026-11-26T15:41:48.7039053+08:00",
+      "epochs": 30,
+      "training_seconds": 14140.1,
+      "resumed_after_epochs": "",
+      "AP": 23.085452,
+      "AP50": 34.201846,
+      "AP75": 24.994723,
+      "AP_S": 10.993796,
+      "AP_M": 25.442785,
+      "AP_L": 32.652374,
+      "checkpoint_sha256": "1219c49f3c4bf60830422a3a40867610463c5dfe2fd83f1a14d669320d21450b",
+      "training_dir": "runs/yolo11n_e1_seed42",
+      "evaluation_dir": "runs/yolo11n_e1_seed42_val"
+    },
+    {
+      "id": "E2",
+      "seed": 42,
+      "close_mosaic": 10,
+      "scale": 0.7,
+      "train_count": 118287,
+      "val_count": 5000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+      "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+      "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+      "started_at": "2026-11-26T19:41:04.8798472+08:00",
+      "epochs": 30,
+      "training_seconds": 14099.265,
+      "resumed_after_epochs": "2",
+      "AP": 24.978257,
+      "AP50": 36.304763,
+      "AP75": 27.090996,
+      "AP_S": 11.979732,
+      "AP_M": 28.229254,
+      "AP_L": 36.723042,
+      "checkpoint_sha256": "df7524051d3f6bc8fa6b578b7f2f4b14effa374f1615d9cd4dea82f7f5afc63d",
+      "training_dir": "runs/yolo11n_e2_seed42",
+      "evaluation_dir": "runs/yolo11n_e2_seed42_val"
+    },
+    {
+      "id": "E3",
+      "seed": 42,
+      "close_mosaic": 5,
+      "scale": 0.7,
+      "train_count": 118287,
+      "val_count": 5000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+      "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+      "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+      "started_at": "2026-11-27T02:25:57.0216575+08:00",
+      "epochs": 30,
+      "training_seconds": 14156.5,
+      "resumed_after_epochs": "",
+      "AP": 24.849315,
+      "AP50": 36.165834,
+      "AP75": 27.01664,
+      "AP_S": 11.80194,
+      "AP_M": 28.103818,
+      "AP_L": 36.124155,
+      "checkpoint_sha256": "97a65d6d5e1dc220fecb6ebceeb0e23f41e8c85d265aacf3fb3ac10afbcf32db",
+      "training_dir": "runs/yolo11n_e3_seed42",
+      "evaluation_dir": "runs/yolo11n_e3_seed42_val"
+    },
+    {
+      "id": "E0",
+      "seed": 43,
+      "close_mosaic": 10,
+      "scale": 0.5,
+      "train_count": 118287,
+      "val_count": 5000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+      "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+      "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+      "started_at": "2026-11-27T06:25:31.3611668+08:00",
+      "epochs": 30,
+      "training_seconds": 13990.3,
+      "resumed_after_epochs": "",
+      "AP": 24.912935,
+      "AP50": 36.329678,
+      "AP75": 27.003355,
+      "AP_S": 11.242017,
+      "AP_M": 27.749799,
+      "AP_L": 36.116604,
+      "checkpoint_sha256": "e1d9fdb1a9322b36fe75af3d18ba8c57594abb4f8307fe307b4f3be22c1ea17b",
+      "training_dir": "runs/yolo11n_e0_seed43",
+      "evaluation_dir": "runs/yolo11n_e0_seed43_val"
+    },
+    {
+      "id": "E3",
+      "seed": 43,
+      "close_mosaic": 5,
+      "scale": 0.7,
+      "train_count": 118287,
+      "val_count": 5000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+      "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+      "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+      "started_at": "2026-11-27T10:22:20.0381746+08:00",
+      "epochs": 30,
+      "training_seconds": 14204.0,
+      "resumed_after_epochs": "",
+      "AP": 21.97766,
+      "AP50": 32.416949,
+      "AP75": 24.001096,
+      "AP_S": 10.303213,
+      "AP_M": 24.954435,
+      "AP_L": 32.104157,
+      "checkpoint_sha256": "197510f66246e0fa76b0a3b1dbd6d62383400ceecb4343fe1b68bb6b8f064ab1",
+      "training_dir": "runs/yolo11n_e3_seed43",
+      "evaluation_dir": "runs/yolo11n_e3_seed43_val"
+    }
+  ],
+  "qualitative_examples": [
+    {
+      "image_id": 8762,
+      "annotation_id": 407115,
+      "category": "traffic light",
+      "selection": "E3 recovers the target",
+      "cases": {
+        "E0": {
+          "matched": false,
+          "displayed_prediction": null
+        },
+        "E1": {
+          "matched": false,
+          "displayed_prediction": null
+        },
+        "E2": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 8762,
+            "file_name": "000000008762.jpg",
+            "category_id": 10,
+            "bbox": [
+              164.323,
+              104.873,
+              20.809,
+              40.785
+            ],
+            "score": 0.23141
+          }
+        },
+        "E3": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 8762,
+            "file_name": "000000008762.jpg",
+            "category_id": 10,
+            "bbox": [
+              164.353,
+              104.751,
+              21.002,
+              41.127
+            ],
+            "score": 0.29993
+          }
+        }
+      }
+    },
+    {
+      "image_id": 38210,
+      "annotation_id": 607529,
+      "category": "skis",
+      "selection": "E3 misses the target",
+      "cases": {
+        "E0": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 38210,
+            "file_name": "000000038210.jpg",
+            "category_id": 35,
+            "bbox": [
+              75.082,
+              530.428,
+              243.689,
+              33.375
+            ],
+            "score": 0.32686
+          }
+        },
+        "E1": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 38210,
+            "file_name": "000000038210.jpg",
+            "category_id": 35,
+            "bbox": [
+              76.903,
+              529.087,
+              242.347,
+              33.486
+            ],
+            "score": 0.31509
+          }
+        },
+        "E2": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 38210,
+            "file_name": "000000038210.jpg",
+            "category_id": 35,
+            "bbox": [
+              72.614,
+              531.149,
+              247.77,
+              32.763
+            ],
+            "score": 0.31509
+          }
+        },
+        "E3": {
+          "matched": false,
+          "displayed_prediction": {
+            "image_id": 38210,
+            "file_name": "000000038210.jpg",
+            "category_id": 35,
+            "bbox": [
+              69.159,
+              529.548,
+              250.31,
+              34.582
+            ],
+            "score": 0.34515
+          }
+        }
+      }
+    },
+    {
+      "image_id": 13291,
+      "annotation_id": 1844909,
+      "category": "frisbee",
+      "selection": "Single-factor disagreement",
+      "cases": {
+        "E0": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 13291,
+            "file_name": "000000013291.jpg",
+            "category_id": 34,
+            "bbox": [
+              217.083,
+              189.149,
+              31.61,
+              29.862
+            ],
+            "score": 0.31027
+          }
+        },
+        "E1": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 13291,
+            "file_name": "000000013291.jpg",
+            "category_id": 34,
+            "bbox": [
+              216.999,
+              188.885,
+              31.461,
+              29.904
+            ],
+            "score": 0.35123
+          }
+        },
+        "E2": {
+          "matched": false,
+          "displayed_prediction": null
+        },
+        "E3": {
+          "matched": true,
+          "displayed_prediction": {
+            "image_id": 13291,
+            "file_name": "000000013291.jpg",
+            "category_id": 34,
+            "bbox": [
+              216.971,
+              187.137,
+              33.054,
+              33.345
+            ],
+            "score": 0.31809
+          }
+        }
+      }
+    }
+  ]
+}

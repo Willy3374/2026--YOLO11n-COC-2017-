@@ -1,0 +1,1 @@
+1219c49f3c4bf60830422a3a40867610463c5dfe2fd83f1a14d669320d21450b  D:\COCO\runs\yolo11n_e1_seed42\weights\last.pt

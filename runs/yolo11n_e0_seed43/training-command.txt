@@ -1,0 +1,1 @@
+detect train model=yolo11n.yaml pretrained=False data=D:\COCO\datasets\coco\coco_train2017.yaml epochs=30 patience=0 imgsz=640 device=0 batch=32 workers=8 amp=True deterministic=True seed=43 optimizer=SGD lr0=0.01 nbs=64 cache=False mosaic=1.0 scale=0.5 close_mosaic=10 mixup=0 cutmix=0 copy_paste=0 save_period=5 val=True project=D:\COCO\runs name=yolo11n_e0_seed43 exist_ok=True

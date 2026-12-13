@@ -1,0 +1,23 @@
+{
+  "method": "Extracted the staging ZIP to a separate workspace, used the recorded Conda environment and official COCO archives, regenerated validation labels and reran inference and COCOeval.",
+  "operator_scope": "Same host and operator workflow",
+  "experiment": "E2-s42",
+  "image_count": 5000,
+  "metrics_percent": {
+    "AP": 24.978257,
+    "AP50": 36.304763,
+    "AP75": 27.090996,
+    "AP_S": 11.979732,
+    "AP_M": 28.229254,
+    "AP_L": 36.723042
+  },
+  "difference_from_report_pp": {
+    "AP": 0.0,
+    "AP50": 0.0,
+    "AP75": 0.0,
+    "AP_S": 0.0,
+    "AP_M": 0.0,
+    "AP_L": 0.0
+  },
+  "metrics_file": "records/package_validation_logs/metrics.json"
+}

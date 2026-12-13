@@ -1,0 +1,43 @@
+loading annotations into memory...
+Done (t=0.23s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=1.32s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=18.81s).
+Accumulating evaluation results...
+DONE (t=3.93s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.231
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.342
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.250
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.110
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.254
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.327
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.244
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.420
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.467
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.226
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.514
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.657
+{
+  "model": "YOLO11n",
+  "split": "COCO 2017 val",
+  "image_count": 5000,
+  "images_with_detections": 4999,
+  "weights_sha256": "1219c49f3c4bf60830422a3a40867610463c5dfe2fd83f1a14d669320d21450b",
+  "metrics_percent": {
+    "AP": 23.085452,
+    "AP50": 34.201846,
+    "AP75": 24.994723,
+    "AP_S": 10.993796,
+    "AP_M": 25.442785,
+    "AP_L": 32.652374
+  },
+  "official_AP_percent": 39.5,
+  "AP_difference_percentage_points": -16.414548,
+  "checkpoint": "D:\\COCO\\runs\\yolo11n_e1_seed42\\weights\\last.pt"
+}

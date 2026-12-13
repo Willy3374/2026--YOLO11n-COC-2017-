@@ -1,0 +1,13 @@
+{
+  "id": "E3",
+  "seed": 42,
+  "close_mosaic": 5,
+  "scale": 0.7,
+  "train_count": 118287,
+  "val_count": 5000,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+  "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+  "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+  "started_at": "2026-11-27T02:25:57.0216575+08:00"
+}

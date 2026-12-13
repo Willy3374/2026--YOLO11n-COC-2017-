@@ -1,0 +1,18 @@
+{
+  "model": "YOLO11n",
+  "split": "COCO 2017 val",
+  "image_count": 5000,
+  "images_with_detections": 4998,
+  "weights_sha256": "197510f66246e0fa76b0a3b1dbd6d62383400ceecb4343fe1b68bb6b8f064ab1",
+  "metrics_percent": {
+    "AP": 21.97766,
+    "AP50": 32.416949,
+    "AP75": 24.001096,
+    "AP_S": 10.303213,
+    "AP_M": 24.954435,
+    "AP_L": 32.104157
+  },
+  "official_AP_percent": 39.5,
+  "AP_difference_percentage_points": -17.52234,
+  "checkpoint": "D:\\COCO\\runs\\yolo11n_e3_seed43\\weights\\last.pt"
+}

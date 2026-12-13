@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local virtualenv and downloaded datasets (not part of submission)
+.envs/
+datasets/
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db
